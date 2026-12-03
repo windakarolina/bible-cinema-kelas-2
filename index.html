@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#123858">
+  <title>Bible Cinema Kelas 2 | SDN 1 Tapen Raya</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#0d243d;color:#fff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;display:grid;place-items:center}
+    main{width:min(100%,1080px);padding:clamp(14px,3vw,36px)}header{text-align:center;margin-bottom:18px}.eyebrow{font-weight:800;color:#ffcf65;font-size:.85rem;letter-spacing:.08em}h1{margin:.35em 0;font-size:clamp(1.45rem,5vw,2.7rem);line-height:1.1}p{margin:.5em 0;color:#d7e8f6}video{width:100%;display:block;aspect-ratio:16/9;background:#000;border-radius:14px;box-shadow:0 16px 40px #0005}footer{text-align:center;margin-top:18px;font-size:.9rem}button{font:inherit;font-weight:700;color:#102943;background:#ffcf65;border:0;border-radius:10px;padding:12px 18px;cursor:pointer;min-height:44px}button:focus-visible{outline:3px solid white;outline-offset:3px}.actions{margin-top:14px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}a{color:#fff;text-decoration:none;padding:12px 16px;border:1px solid #90b4cc;border-radius:10px;font-weight:650}a:hover{background:#1c4567}@media (max-width:560px){video{border-radius:9px}main{padding:12px}footer{font-size:.8rem}}
+  </style>
+</head>
+<body>
+  <main>
+    <header><div class="eyebrow">BIBLE CINEMA • PAK KELAS 2</div><h1>Aku Mengasihi Sesama</h1><p>SDN 1 Tapen Raya · Yohanes 13:34</p></header>
+    <video id="film" controls playsinline preload="metadata" aria-label="Video pembelajaran Aku Mengasihi Sesama"><source src="video.mp4" type="video/mp4">Peramban Anda tidak mendukung pemutaran video.</video>
+    <div class="actions"><button id="play">▶ Putar video</button><button id="full">Layar penuh</button><a href="video.mp4" download="Bible_Cinema_Kelas_2.mp4">Unduh video</a></div>
+    <footer><strong>Winda Karolina, S.Pd.K</strong><br>Guru Pendidikan Agama Kristen dan Budi Pekerti</footer>
+  </main>
+  <script>
+    const v=document.getElementById('film');document.getElementById('play').addEventListener('click',()=>{v.play().catch(()=>{});});document.getElementById('full').addEventListener('click',()=>{if(v.requestFullscreen)v.requestFullscreen().catch(()=>{});else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();});
+  </script>
+</body>
+</html>
